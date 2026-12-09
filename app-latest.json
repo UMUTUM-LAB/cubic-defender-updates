@@ -1,0 +1,27 @@
+{
+  "version": "0.14.0",
+  "date": "2026-12-09",
+  "notes": [
+    "Finition vers la v1.0 : nouveau logo, autoprotection, notifications, icône près de l'horloge, réglages, assistant, mise à jour de l'application."
+  ],
+  "files": [
+    {
+      "name": "cubic-defender.exe",
+      "url": "app/0.14.0/cubic-defender.exe",
+      "sha256": "1155cace4cea8dea2b4b2a6d315e25d4193dc7043c2c2dfbbc50e1e6eb0b3ce9",
+      "size": 35095040
+    },
+    {
+      "name": "cubic-defender-service.exe",
+      "url": "app/0.14.0/cubic-defender-service.exe",
+      "sha256": "64b2a934c5b26c0607f2ceed45b50badb27ad04993a67630c26e45e165114c64",
+      "size": 33095168
+    },
+    {
+      "name": "cubic-defender-ui.exe",
+      "url": "app/0.14.0/cubic-defender-ui.exe",
+      "sha256": "34fe1c6ea6f6a35ff9fbe130207798ee176100c9bf63310d3f1de25403668099",
+      "size": 44593664
+    }
+  ]
+}
