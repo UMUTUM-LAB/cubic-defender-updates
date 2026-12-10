@@ -1,27 +1,27 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "date": "2026-12-10",
   "notes": [
-    "Intelligence réseau : comportement normal appris, anomalies expliquées simplement (balises, balayages, adresses malveillantes, DNS suspects), riposte simulée puis appliquée, isolement de l'ordinateur."
+    "Protection avancée : coffre de documents et récupération automatique après un rançongiciel, garde anti-exploit (documents piégés, suppression des sauvegardes, PowerShell caché), score de risque des programmes inconnus."
   ],
   "files": [
     {
       "name": "cubic-defender.exe",
-      "url": "app/0.15.0/cubic-defender.exe",
-      "sha256": "a5f2da32b9090c9cfc3bbae428f2d2c78307cbca90d631ca31834ccea497f03b",
-      "size": 35825152
+      "url": "app/0.16.0/cubic-defender.exe",
+      "sha256": "ba901fcf2cd5bb561b9028449e00a2f57b1f3355be6cbd681365a2f56395b34b",
+      "size": 36102144
     },
     {
       "name": "cubic-defender-service.exe",
-      "url": "app/0.15.0/cubic-defender-service.exe",
-      "sha256": "abeca40cbd36863ed22b404c45e0e85eced63e8074f92ad2951555dca9070ac9",
-      "size": 33094144
+      "url": "app/0.16.0/cubic-defender-service.exe",
+      "sha256": "413c535433585e9b42b1ff160417acb864b80f62d185cd62ecebea86e49b45cd",
+      "size": 33537536
     },
     {
       "name": "cubic-defender-ui.exe",
-      "url": "app/0.15.0/cubic-defender-ui.exe",
-      "sha256": "bdb8adb961b7cd9029fe4c830d49c16f929a2009f8a3a58733f4abbd64553423",
-      "size": 45406208
+      "url": "app/0.16.0/cubic-defender-ui.exe",
+      "sha256": "badf03426b5adc4f06932b04c9e99da2522bbcc8d9c90ac92c634f26d95fcef1",
+      "size": 45880320
     }
   ]
 }
