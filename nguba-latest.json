@@ -1,32 +1,30 @@
 {
-  "version": "0.20.0",
-  "date": "2026-12-13",
+  "version": "0.23.0",
+  "date": "2026-12-18",
   "notes": [
-    "Analyses plus rapides : les fichiers sains inchangés ne sont plus relus",
-    "Carte du réseau : relations entre vos appareils (écoute passive) et fiche complète au clic droit",
-    "Intelligence réseau : balises à rythme variable, déplacements latéraux, programme à l'origine d'un nom de domaine suspect",
-    "Analyse des scripts exécutés (PowerShell, VBScript, JScript, macros Office) avec arrêt des scripts très dangereux",
-    "Score de risque : un programme sain compressé n'est plus jugé dangereux",
-    "Inclut les corrections de sécurité de la 0.19.0 (tests d'intrusion)"
+    "Bouclier IA : protection contre les attaques menées par des agents d'IA comme ARTEX (alerte du FBI et analyses de Microsoft), avec arrêt du programme qui donne les ordres",
+    "Fichiers pièges, blocage des adresses qui essaient des mots de passe en rafale, protection qui se durcit seule pendant une attaque",
+    "Surveillance de vos agents d'IA (outils MCP, consignes cachées) et rapport comportemental imprimable du réseau et des applications",
+    "Second modèle d'apprentissage entraîné sur SOREL-20M (Sophos-ReversingLabs), utilisé avec l'autorisation écrite de Sophos Limited"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "app/0.20.0/nguba.exe",
-      "sha256": "55b42ae270cf21d1d51a363337cdca56b2fddf8e0e6c78b83020c287922cc6d2",
-      "size": 36838400
+      "url": "app/0.23.0/nguba.exe",
+      "sha256": "76b09fa5eb08554433a6fbe3300f120e50aaf8693362eb7d073a3ba953835b50",
+      "size": 43060736
     },
     {
       "name": "nguba-service.exe",
-      "url": "app/0.20.0/nguba-service.exe",
-      "sha256": "2d88f51bacd168b263f4e2d76e2801eeb7e6662db1cec2e62e21b0030c9ec7c5",
-      "size": 34327040
+      "url": "app/0.23.0/nguba-service.exe",
+      "sha256": "3d168f529b99f73fe601fef5582ac6768ad0f5f9162e9bd895bcaf8011d89799",
+      "size": 40997888
     },
     {
       "name": "nguba-ui.exe",
-      "url": "app/0.20.0/nguba-ui.exe",
-      "sha256": "ee8332fbc7bbf55042620bc6e00824d37557f6d74bfc6d824fa7267aac454017",
-      "size": 46404608
+      "url": "app/0.23.0/nguba-ui.exe",
+      "sha256": "f026e86a54d8b3bb0eb6fef06babc53706122be542f903c3ebb3dba5d5e509ee",
+      "size": 53315072
     }
   ]
 }
