@@ -32,6 +32,8 @@ Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visib
 | Fichier | Rôle |
 |---|---|
 | `rules-bundle.json` et `.sig` | règles de détection YARA, leur numéro de version et leur signature |
+| `mobile-indicators.json` et `.sig` | application Android : familles d'applications malveillantes et espionnes |
+| `sites-arnaque.bin` et `.sig` | application Android : empreintes des sites d'arnaque connus |
 | `nguba-latest.json` et `.sig` | dernière version de l'application, empreinte SHA-256 de chaque programme et signature |
 | `app-latest.json` et `.sig` | même rôle pour les anciennes versions (CUBIC DEFENDER) |
 | `app/` | programmes de chaque version publiée |
@@ -46,3 +48,6 @@ fichiers à la main.
 Règles NGUBA sous Apache 2.0 ; règles
 [ReversingLabs](https://github.com/reversinglabs/reversinglabs-yara-rules) sous
 licence MIT (voir `LICENSE-ReversingLabs.txt`).
+
+Listes Android : Echap (CC BY 4.0), ESET (BSD), MVT (MIT), Amnesty International (CC BY 2.0),
+PRODAFT (MIT) et Phishing.Database (MIT), textes dans `LICENSES-listes-android.txt`.
