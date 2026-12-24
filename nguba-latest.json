@@ -1,7 +1,8 @@
 {
-  "version": "0.24.2",
+  "version": "0.24.3",
   "date": "2026-12-24",
   "notes": [
+    "Protection renforcée : quatre formes d'attaque que la 0.24.2 pouvait laisser passer sont de nouveau arrêtées",
     "Beaucoup moins de fausses alertes : 7-Zip et les autres logiciels d'archives ne sont plus pris pour des rançongiciels",
     "Un fichier restauré n'est plus repris : liste « Fichiers autorisés » dans l'écran Quarantaine",
     "Écran Quarantaine : l'erreur « Accès refusé » est corrigée",
@@ -10,21 +11,21 @@
   "files": [
     {
       "name": "nguba.exe",
-      "url": "app/0.24.2/nguba.exe",
-      "sha256": "0218e7a9eb9a65652b3c63931a6e571448744156df4598c7dde466a4895f4d4a",
-      "size": 59310080
+      "url": "app/0.24.3/nguba.exe",
+      "sha256": "d8d3ee4f9c8214d6b7192bb0e2295a8ea84cd4a6424abe56322beaa4cba4e05d",
+      "size": 59306496
     },
     {
       "name": "nguba-service.exe",
-      "url": "app/0.24.2/nguba-service.exe",
-      "sha256": "6f7324f68cbd81c8d301e3242b84584f03bd299fd684f7238f78b1e9de3d5ec4",
-      "size": 38018560
+      "url": "app/0.24.3/nguba-service.exe",
+      "sha256": "0463be91747338eaa74a9827c5df55298e9aea57e4fa7b465a00b99a95d45506",
+      "size": 38024192
     },
     {
       "name": "nguba-ui.exe",
-      "url": "app/0.24.2/nguba-ui.exe",
-      "sha256": "e9c6ffb78ebcd73f6a0c64c8b300ed1e5488242df4cea0184cf1fef730bda633",
-      "size": 80056320
+      "url": "app/0.24.3/nguba-ui.exe",
+      "sha256": "93f26873e5b006886dc79077d1a06c1ff8f1f13ebc2a1ffd85c4fb8c5e8b6fe3",
+      "size": 80043008
     }
   ]
 }
