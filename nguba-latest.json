@@ -1,31 +1,31 @@
 {
-  "version": "0.18.0",
-  "date": "2026-12-11",
+  "version": "0.32.0",
+  "date": "2026-12-25",
   "notes": [
-    "Fin des fausses alertes « arrêt anormal » : chaque arrêt est expliqué d'après le journal de Windows (redémarrage, Windows Update, coupure, écran bleu, plantage, arrêt forcé)",
-    "Journal : onglet « Arrêts et redémarrages »",
-    "Nouvelle vue « Bases de signatures » : licence, version, date et emplacement de chaque base",
-    "Base communautaire YARA Forge (environ 4 300 règles, filtrées par licence, mise à jour chaque semaine)",
-    "Garde-fou : aucun processus vital de Windows ne peut être arrêté"
+    "Mise à jour réparée : l'interface s'ouvre sans aucun fichier à part",
+    "PC lent ou occupé : la protection a le temps de redémarrer après une mise à jour, et la vraie cause est affichée si elle échoue",
+    "Prise de contrôle : le passage en administrateur à votre insu et les outils de vol de mots de passe connus sont arrêtés",
+    "Commandes lancées depuis un autre ordinateur : arrêtées quand elles ressemblent à celles des outils d'intrusion, signalées sinon",
+    "Logiciel de contrôle à distance installé en silence (AnyDesk...), compte Windows ajouté ou programme caché au démarrage : vous êtes prévenu"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "app/0.18.0/nguba.exe",
-      "sha256": "33dd3aea025f2e0a4b8f3755c11d34952e427a0016aa1a6c121a4a8824343976",
-      "size": 36349440
+      "url": "app/0.32.0/nguba.exe",
+      "sha256": "cf41b240707ab5cb715edd0384f7962c7d3a5f48ec4916e741338a09086545cc",
+      "size": 59815424
     },
     {
       "name": "nguba-service.exe",
-      "url": "app/0.18.0/nguba-service.exe",
-      "sha256": "8c9844631f415a03459a46410f594fe9c9ce3ae5e0a1a91bb3f0d9040b668692",
-      "size": 33932288
+      "url": "app/0.32.0/nguba-service.exe",
+      "sha256": "d09eeb5b62ab8c2956aac1acace37ed38d0b98870ea44c9bfa64f9726a5d7795",
+      "size": 38226944
     },
     {
       "name": "nguba-ui.exe",
-      "url": "app/0.18.0/nguba-ui.exe",
-      "sha256": "a2579205fbe5a1b3f7ce1e052137354544a3890138c256a9267928a61f819860",
-      "size": 46156800
+      "url": "app/0.32.0/nguba-ui.exe",
+      "sha256": "f75f1e3ef4e39254d9c00451f1da70621e739d963cc6d6e5913a31b01c011a6f",
+      "size": 83443200
     }
   ]
 }

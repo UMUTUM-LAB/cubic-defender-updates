@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-La mise à jour automatique est en pause depuis le 25/12/2026 : l'interface de la 0.30.1 ne s'ouvrait pas sur certains PC. La 0.30.2 corrigera ce défaut. Le détail de chaque version est dans le
+Version publiée ici : **0.32.0** (25/12/2026), avec la mise à jour intégrée réparée. Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/cubic-defender/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
