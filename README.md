@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-Version publiée ici : **0.24.3** (24/12/2026), avec beaucoup moins de fausses alertes. Le détail de chaque version est dans le
+Version publiée ici : **0.30.1** (25/12/2026), qui reconnaît mieux les intrusions. Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/cubic-defender/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
