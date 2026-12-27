@@ -1,31 +1,30 @@
 {
-  "version": "0.32.0",
-  "date": "2026-12-25",
+  "version": "1.1.0",
+  "date": "2026-12-27",
   "notes": [
-    "Mise à jour réparée : l'interface s'ouvre sans aucun fichier à part",
-    "PC lent ou occupé : la protection a le temps de redémarrer après une mise à jour, et la vraie cause est affichée si elle échoue",
-    "Prise de contrôle : le passage en administrateur à votre insu et les outils de vol de mots de passe connus sont arrêtés",
-    "Commandes lancées depuis un autre ordinateur : arrêtées quand elles ressemblent à celles des outils d'intrusion, signalées sinon",
-    "Logiciel de contrôle à distance installé en silence (AnyDesk...), compte Windows ajouté ou programme caché au démarrage : vous êtes prévenu"
+    "« Que faire ? » sur chaque alerte : une fiche explique le programme (signature, origine, démarrage, connexions) et donne un avis",
+    "Boutons d'action : mettre en quarantaine, arrêter, couper d'Internet ou « C'est mon programme »",
+    "Moins de fausses alertes : ARTEX, réglages d'agents d'IA, gros déplacements de fichiers, serveurs de Microsoft",
+    "Publiciel Neoreklami reconnu, et bibliothèques suspectes cachées derrière rundll32 signalées dès le démarrage"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "app/0.32.0/nguba.exe",
-      "sha256": "cf41b240707ab5cb715edd0384f7962c7d3a5f48ec4916e741338a09086545cc",
-      "size": 59815424
+      "url": "app/1.1.0/nguba.exe",
+      "sha256": "09047329f36ef2114181470e0857f0b46caaf38eb40999433e23adc9ed390af4",
+      "size": 59988480
     },
     {
       "name": "nguba-service.exe",
-      "url": "app/0.32.0/nguba-service.exe",
-      "sha256": "d09eeb5b62ab8c2956aac1acace37ed38d0b98870ea44c9bfa64f9726a5d7795",
-      "size": 38226944
+      "url": "app/1.1.0/nguba-service.exe",
+      "sha256": "589075bc65b7af946fd264c92c4efe5017d46d6e07b122d283c6fe3e1bb9eb5a",
+      "size": 38368256
     },
     {
       "name": "nguba-ui.exe",
-      "url": "app/0.32.0/nguba-ui.exe",
-      "sha256": "f75f1e3ef4e39254d9c00451f1da70621e739d963cc6d6e5913a31b01c011a6f",
-      "size": 83443200
+      "url": "app/1.1.0/nguba-ui.exe",
+      "sha256": "590d76d2afc0c4460e01cd3089a39f21acccb028fde36c0f2af5ebea7471397b",
+      "size": 83771904
     }
   ]
 }
