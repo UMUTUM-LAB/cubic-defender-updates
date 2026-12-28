@@ -1,7 +1,7 @@
 # NGUBA : mises à jour
 
 Ce dépôt public contient les mises à jour téléchargées automatiquement par
-**[NGUBA](https://github.com/UMUTUM-LAB/cubic-defender)**, antivirus open source pour
+**[NGUBA](https://github.com/UMUTUM-LAB/NGUBA)**, antivirus open source pour
 Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ![Accueil de NGUBA 0.23](images/accueil.jpg)
@@ -9,7 +9,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 ## Nouveautés en images
 
 Version publiée ici : **1.1.0** (27/12/2026), avec les boutons d'action sur les alertes. Le détail de chaque version est dans le
-[journal des modifications](https://github.com/UMUTUM-LAB/cubic-defender/blob/main/CHANGELOG.md).
+[journal des modifications](https://github.com/UMUTUM-LAB/NGUBA/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
 <table>
