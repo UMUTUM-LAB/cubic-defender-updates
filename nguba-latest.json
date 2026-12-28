@@ -1,30 +1,32 @@
 {
-  "version": "1.1.0",
-  "date": "2026-12-27",
+  "version": "1.2.0",
+  "date": "2026-12-28",
   "notes": [
-    "« Que faire ? » sur chaque alerte : une fiche explique le programme (signature, origine, démarrage, connexions) et donne un avis",
-    "Boutons d'action : mettre en quarantaine, arrêter, couper d'Internet ou « C'est mon programme »",
-    "Moins de fausses alertes : ARTEX, réglages d'agents d'IA, gros déplacements de fichiers, serveurs de Microsoft",
-    "Publiciel Neoreklami reconnu, et bibliothèques suspectes cachées derrière rundll32 signalées dès le démarrage"
+    "Analyse hors ligne : Microsoft Defender avant Windows, ou clé USB de secours Nguba pour les virus qui reviennent",
+    "Nguba ne met plus son propre fichier de signatures en quarantaine",
+    "Quarantaine plus lisible : « Détails », boutons toujours visibles, « Que faire ? » sur plus d'alertes",
+    "Rapport du journal à part, colonnes réglables à la souris, messages que l'on peut fermer",
+    "Les prochaines mises à jour reprendront là où le téléchargement s'est arrêté",
+    "Envoi des activités, seulement si vous l'acceptez dans Réglages"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "app/1.1.0/nguba.exe",
-      "sha256": "09047329f36ef2114181470e0857f0b46caaf38eb40999433e23adc9ed390af4",
-      "size": 59988480
+      "url": "app/1.2.0/nguba.exe",
+      "sha256": "e91f7c9b8866f15f2a56a89feb2198122cff64808a1e55dceb39f6a1a1ffbb70",
+      "size": 60269568
     },
     {
       "name": "nguba-service.exe",
-      "url": "app/1.1.0/nguba-service.exe",
-      "sha256": "589075bc65b7af946fd264c92c4efe5017d46d6e07b122d283c6fe3e1bb9eb5a",
-      "size": 38368256
+      "url": "app/1.2.0/nguba-service.exe",
+      "sha256": "c49efa87aed7140f241a0fe5164ebab6f6559150b02c021b4a43bff81c780205",
+      "size": 38409728
     },
     {
       "name": "nguba-ui.exe",
-      "url": "app/1.1.0/nguba-ui.exe",
-      "sha256": "590d76d2afc0c4460e01cd3089a39f21acccb028fde36c0f2af5ebea7471397b",
-      "size": 83771904
+      "url": "app/1.2.0/nguba-ui.exe",
+      "sha256": "7a2cced5457ebf38f48b21a3b3a96251f85ae392b972466967df406e8708e58a",
+      "size": 84561408
     }
   ]
 }

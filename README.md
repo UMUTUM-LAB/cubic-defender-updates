@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-Version publiée ici : **1.1.0** (27/12/2026), avec les boutons d'action sur les alertes. Le détail de chaque version est dans le
+Version publiée ici : **1.2.0** (28/12/2026), avec l'analyse hors ligne, la clé USB de secours et une quarantaine plus lisible. Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/NGUBA/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
@@ -35,6 +35,7 @@ Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visib
 | `mobile-indicators.json` et `.sig` | application Android : familles d'applications malveillantes et espionnes |
 | `sites-arnaque.bin` et `.sig` | application Android : empreintes des sites d'arnaque connus |
 | `nguba-latest.json` et `.sig` | dernière version de l'application, empreinte SHA-256 de chaque programme et signature |
+| `secours-latest.json` et `.sig` | clé USB de secours : adresse, taille et empreinte SHA-256 de son archive, et signature |
 | `app-latest.json` et `.sig` | même rôle pour les anciennes versions (CUBIC DEFENDER) |
 | `app/` | programmes de chaque version publiée |
 | `images/` | captures de cette page |
