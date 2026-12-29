@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-Version publiée ici : **1.2.0** (28/12/2026), avec l'analyse hors ligne, la clé USB de secours et une quarantaine plus lisible. Le détail de chaque version est dans le
+Version publiée ici : **1.3.0** (29/12/2026), avec l'alerte « à vérifier » et le score de risque des bibliothèques (DLL). Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/NGUBA/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
