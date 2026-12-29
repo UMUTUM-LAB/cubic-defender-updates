@@ -1,0 +1,2 @@
+b923d42f37eb69c55daf68f3c6ffcb4ca2d94febe0f187c3d62cf5cbf0bb1212  Nguba-1.3.0-arm64.apk
+689a218982f684f172aaf8cdfccfd6a1186810b6bfd0f73c364c0706920f5abc  Nguba-1.3.0-armv7.apk
