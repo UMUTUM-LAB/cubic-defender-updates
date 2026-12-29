@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-Version publiée ici : **1.3.0** (29/12/2026), avec l'alerte « à vérifier » et le score de risque des bibliothèques (DLL). Le détail de chaque version est dans le
+Version publiée ici : **1.4.0** (29/12/2026), avec deux modèles de détection entraînés sur la totalité de leurs données. Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/NGUBA/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
@@ -37,7 +37,7 @@ Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visib
 | `nguba-latest.json` et `.sig` | dernière version de l'application, empreinte SHA-256 de chaque programme et signature |
 | `secours-latest.json` et `.sig` | clé USB de secours : adresse, taille et empreinte SHA-256 de son archive, et signature |
 | `app-latest.json` et `.sig` | même rôle pour les anciennes versions (CUBIC DEFENDER) |
-| `app/` | programmes de chaque version publiée |
+| `app/` | programmes de chaque version publiée, jusqu'à la 1.3.0. Depuis la 1.4.0, ils sont téléchargés depuis la [page des versions](https://github.com/UMUTUM-LAB/NGUBA/releases) |
 | `images/` | captures de cette page |
 
 Les signatures sont au format Ed25519 (hexadécimal). Le logiciel refuse toute mise à jour

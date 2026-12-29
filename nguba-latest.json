@@ -1,29 +1,28 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "date": "2026-12-29",
   "notes": [
-    "Alerte « à vérifier » : un programme non signé très semblable à des virus connus est signalé, sans quarantaine d'office",
-    "Les bibliothèques (DLL) reçoivent aussi un score, et tout ce qui se lance avec Windows est vérifié au démarrage de Nguba",
-    "Les activateurs pirates de Windows et d'Office sont signalés comme outils à risque"
+    "Deux modèles de détection réentraînés sur la totalité de leurs données : plus de virus reconnus pour autant de fausses alertes",
+    "L'analyse complète démarre au premier clic"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "app/1.3.0/nguba.exe",
-      "sha256": "ec5742984443fc4e47c50d9574ec84180858c773db43a2d41e2485cc8b3352b2",
-      "size": 60263936
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.4.0/nguba.exe",
+      "sha256": "a5f7dc4af336a0b9d8d5024299fc80bf4d79964ff0c6d502a983dcf30947cf4e",
+      "size": 88457216
     },
     {
       "name": "nguba-service.exe",
-      "url": "app/1.3.0/nguba-service.exe",
-      "sha256": "8a9a979244095648d9356dc427f9514985a1d4a5d4317d5bb64a99edee7984da",
-      "size": 38430720
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.4.0/nguba-service.exe",
+      "sha256": "e60d950f285b2702ab1e59d25ee165cb0f4c2898561cd952a7fa2385f80a46d5",
+      "size": 66628096
     },
     {
       "name": "nguba-ui.exe",
-      "url": "app/1.3.0/nguba-ui.exe",
-      "sha256": "ecca65862bb56ac151570634ec43334b890b608e6b392575e6361e8bef4a9334",
-      "size": 84606976
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.4.0/nguba-ui.exe",
+      "sha256": "604569ef65f965f97fe28d3ca37cbb0432a723a04ac1649519930520c946f30e",
+      "size": 112803840
     }
   ]
 }
