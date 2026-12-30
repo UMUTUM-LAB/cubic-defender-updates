@@ -1,17 +1,17 @@
 {
- "version": "1.5.0",
- "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/tag/1.5.0",
- "notes": "Wi-Fi piégé : Internet coupé tout de suite, puis vous choisissez. Alerte si une application contacte un site inhabituel à intervalles réguliers.",
+ "version": "2.0.0",
+ "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/tag/2.0.0",
+ "notes": "Nouvelle interface : quatre onglets, bouton Urgence, cinq protections",
  "apk": {
   "arm64": {
-   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/Nguba-1.5.0-arm64.apk",
-   "sha256": "c89e9df551243c9517015d642ca2981abbb7b19f6e2f0b52453aed9da25b7671",
-   "size": 46546486
+   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.0/Nguba-2.0.0-arm64.apk",
+   "sha256": "384f8d41daa0dac47856fe0a97637c78de33679f8c22417481f20857c1aa8b8e",
+   "size": 46647236
   },
   "armv7": {
-   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/Nguba-1.5.0-armv7.apk",
-   "sha256": "48c38a4698052b5817afc7c18eb855573cc3ab74079b831b74f835fef3447889",
-   "size": 45380192
+   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.0/Nguba-2.0.0-armv7.apk",
+   "sha256": "787e8a456adc6a231ca95848800d5af375f5309b3ede08cf54409e65635283d4",
+   "size": 45465470
   }
  }
 }
