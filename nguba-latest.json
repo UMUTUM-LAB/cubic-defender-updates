@@ -1,28 +1,29 @@
 {
-  "version": "1.4.0",
-  "date": "2026-12-29",
+  "version": "1.5.0",
+  "date": "2026-12-30",
   "notes": [
-    "Deux modèles de détection réentraînés sur la totalité de leurs données : plus de virus reconnus pour autant de fausses alertes",
-    "L'analyse complète démarre au premier clic"
+    "Historique des analyses : bouton dans la page Analyse, fichiers détectés et rapport",
+    "Résultat d'analyse plus clair : fausses alertes probables séparées des vraies menaces",
+    "Agents d'IA mieux surveillés : compétences, réglages communs, effacement massif, fiche par application"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.4.0/nguba.exe",
-      "sha256": "a5f7dc4af336a0b9d8d5024299fc80bf4d79964ff0c6d502a983dcf30947cf4e",
-      "size": 88457216
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/nguba.exe",
+      "sha256": "7e5885c480783c35c27ad683fc8aada07d9ae750814c740f1f8cba6f6a3b01f5",
+      "size": 88464384
     },
     {
       "name": "nguba-service.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.4.0/nguba-service.exe",
-      "sha256": "e60d950f285b2702ab1e59d25ee165cb0f4c2898561cd952a7fa2385f80a46d5",
-      "size": 66628096
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/nguba-service.exe",
+      "sha256": "d6c46c2f4bd1a84fe53cf30079ab5c18973533a8a3182a9f3e30b70fc1815b89",
+      "size": 66654720
     },
     {
       "name": "nguba-ui.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.4.0/nguba-ui.exe",
-      "sha256": "604569ef65f965f97fe28d3ca37cbb0432a723a04ac1649519930520c946f30e",
-      "size": 112803840
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/nguba-ui.exe",
+      "sha256": "8686eb86cfdd916d7d9f0174363bec37d0bc816bc77a7b08f7828a78ec16b7de",
+      "size": 113225728
     }
   ]
 }
