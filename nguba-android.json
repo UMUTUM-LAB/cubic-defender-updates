@@ -1,17 +1,17 @@
 {
- "version": "2.0.1",
- "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/tag/2.0.1",
- "notes": "Arrêt brutal à l'ouverture corrigé sur Android 11",
+ "version": "2.1.0",
+ "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/tag/2.1.0",
+ "notes": "Les gros fichiers sont vérifiés aussi : programmes, installateurs et archives sont lus en entier, les vidéos ont un contrôle rapide.",
  "apk": {
   "arm64": {
-   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/Nguba-2.0.1-arm64.apk",
-   "sha256": "eb15160e032ae40aeeb9e924dbec0b8ac0351b9aaa9cc108dec28724835bf308",
-   "size": 46649872
+   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.0/Nguba-2.1.0-arm64.apk",
+   "sha256": "ecc9d704d71484939d0a483db8041a463ea56dd938a45f2a4ae65c6803c48353",
+   "size": 46662764
   },
   "armv7": {
-   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/Nguba-2.0.1-armv7.apk",
-   "sha256": "91c03a3c73659ecf02311eccc117845d424c54e233e7c8668b996ca3c8416e63",
-   "size": 45469086
+   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.0/Nguba-2.1.0-armv7.apk",
+   "sha256": "3b2885cce0b870270940f28633d989036425809a646859cacea29a4576946751",
+   "size": 45488246
   }
  }
 }
