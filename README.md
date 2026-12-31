@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-Version publiée ici : **1.5.0** (30/12/2026), avec l'historique des analyses et une meilleure surveillance des agents d'IA. Le détail de chaque version est dans le
+Version publiée ici : **2.0.1** (31/12/2026), avec des analyses qui ne provoquent plus de téléchargements et un affichage qui n'est plus coupé. Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/NGUBA/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 

@@ -1,29 +1,29 @@
 {
-  "version": "1.5.0",
-  "date": "2026-12-30",
+  "version": "2.0.1",
+  "date": "2026-12-31",
   "notes": [
-    "Historique des analyses : bouton dans la page Analyse, fichiers détectés et rapport",
-    "Résultat d'analyse plus clair : fausses alertes probables séparées des vraies menaces",
-    "Agents d'IA mieux surveillés : compétences, réglages communs, effacement massif, fiche par application"
+    "L'analyse ne provoque plus de téléchargements : les fichiers « en ligne seulement » (OneDrive…) ne sont plus lus",
+    "Fichiers trop gros et fichiers en ligne comptés à part dans le résultat d'une analyse",
+    "Affichage : menu et cartes ne sont plus coupés, même quand Windows agrandit l'écran"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/nguba.exe",
-      "sha256": "7e5885c480783c35c27ad683fc8aada07d9ae750814c740f1f8cba6f6a3b01f5",
-      "size": 88464384
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/nguba.exe",
+      "sha256": "3c51395f13284784dc23d1240f2537e763ca45a714f754fa8ededef0fd5ebe00",
+      "size": 88476672
     },
     {
       "name": "nguba-service.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/nguba-service.exe",
-      "sha256": "d6c46c2f4bd1a84fe53cf30079ab5c18973533a8a3182a9f3e30b70fc1815b89",
-      "size": 66654720
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/nguba-service.exe",
+      "sha256": "b3cd80d9da64e31e9d33e3cfe2aea40fa0059e9532ec02839619414c09785309",
+      "size": 66659328
     },
     {
       "name": "nguba-ui.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/1.5.0/nguba-ui.exe",
-      "sha256": "8686eb86cfdd916d7d9f0174363bec37d0bc816bc77a7b08f7828a78ec16b7de",
-      "size": 113225728
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/nguba-ui.exe",
+      "sha256": "eea8630d0fa55af2d135b3175b5d5c9ebce730f6be11025ad67b88fd31758547",
+      "size": 113227264
     }
   ]
 }
