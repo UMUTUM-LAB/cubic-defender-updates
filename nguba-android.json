@@ -1,17 +1,17 @@
 {
- "version": "2.0.0",
- "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/tag/2.0.0",
- "notes": "Nouvelle interface : quatre onglets, bouton Urgence, cinq protections",
+ "version": "2.0.1",
+ "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/tag/2.0.1",
+ "notes": "Arrêt brutal à l'ouverture corrigé sur Android 11",
  "apk": {
   "arm64": {
-   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.0/Nguba-2.0.0-arm64.apk",
-   "sha256": "384f8d41daa0dac47856fe0a97637c78de33679f8c22417481f20857c1aa8b8e",
-   "size": 46647236
+   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/Nguba-2.0.1-arm64.apk",
+   "sha256": "eb15160e032ae40aeeb9e924dbec0b8ac0351b9aaa9cc108dec28724835bf308",
+   "size": 46649872
   },
   "armv7": {
-   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.0/Nguba-2.0.0-armv7.apk",
-   "sha256": "787e8a456adc6a231ca95848800d5af375f5309b3ede08cf54409e65635283d4",
-   "size": 45465470
+   "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.0.1/Nguba-2.0.1-armv7.apk",
+   "sha256": "91c03a3c73659ecf02311eccc117845d424c54e233e7c8668b996ca3c8416e63",
+   "size": 45469086
   }
  }
 }
