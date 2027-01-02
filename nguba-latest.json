@@ -1,29 +1,29 @@
 {
-  "version": "2.1.0",
-  "date": "2027-01-01",
+  "version": "2.1.1",
+  "date": "2027-01-02",
   "notes": [
-    "Les fichiers de plus de 100 Mo sont analysés aussi : des virus se gonflent de vide pour échapper à l'analyse",
-    "Vidéos, musique et photos : contrôle rapide du début et de la fin",
-    "Une analyse complète peut durer plus longtemps, car plus de fichiers sont lus"
+    "Mise à jour de sécurité conseillée : Nguba résiste mieux aux programmes qui cherchent à le détourner",
+    "Le Bureau, les Documents et les Images déplacés par OneDrive sont surveillés",
+    "De nombreux bugs corrigés : réglages abîmés, rafales d'alertes, mises à jour interrompues, coffre de documents"
   ],
   "files": [
     {
       "name": "nguba.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.0/nguba.exe",
-      "sha256": "bd30b91ba6d4427a3f7dfe260806cd1fba1d7b11334fd5d679d10a44c46c28af",
-      "size": 88492032
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.1/nguba.exe",
+      "sha256": "f4909a7d3d527749e05eb253964cae3e3f6c36b85cc1c61553266ceb934441d1",
+      "size": 88556544
     },
     {
       "name": "nguba-service.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.0/nguba-service.exe",
-      "sha256": "49b7d2282058ed47d5970eb09f041f9ae7bec23b0519fc9001a8628c8ee9ef3e",
-      "size": 66743808
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.1/nguba-service.exe",
+      "sha256": "8c574c945726aa41bbc76764775e10e4207089c8ee47b9d555c54de4d1a65ef8",
+      "size": 67005440
     },
     {
       "name": "nguba-ui.exe",
-      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.0/nguba-ui.exe",
-      "sha256": "0723532d5fb30da0ee5f652ecb01f7bb1209eead58106064ed27e55d979123c4",
-      "size": 113234432
+      "url": "https://github.com/UMUTUM-LAB/NGUBA/releases/download/2.1.1/nguba-ui.exe",
+      "sha256": "54e3f22f761b23eced39a755830fe0a3c0f52eeb95d569e4f52f59688afb7271",
+      "size": 113266176
     }
   ]
 }

@@ -8,7 +8,7 @@ Windows (appelé CUBIC DEFENDER jusqu'à la version 0.16).
 
 ## Nouveautés en images
 
-Version publiée ici : **2.1.0** (01/01/2027), qui analyse aussi les fichiers de plus de 100 Mo. Le détail de chaque version est dans le
+Version publiée ici : **2.1.1** (02/01/2027), mise à jour de sécurité issue de tests d'intrusion sur Nguba. Le détail de chaque version est dans le
 [journal des modifications](https://github.com/UMUTUM-LAB/NGUBA/blob/main/CHANGELOG.md).
 Cliquez sur une image pour l'agrandir. Les programmes, adresses et alertes visibles sont des données d'exemple.
 
